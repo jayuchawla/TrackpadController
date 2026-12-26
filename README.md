@@ -1,5 +1,11 @@
 # Trackpad Controller
 
+<p align="center">
+  <img src="docs/image.png"
+       alt="Trackpad Controller gesture map"
+       width="750">
+</p>
+
 A lightweight macOS menu-bar utility that turns trackpad edge gestures into system controls.
 
 ## Gestures
